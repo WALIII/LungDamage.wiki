@@ -1,6 +1,7 @@
 Welcome to the LungDamage wiki!
 
 If you are new to Matlab please follow these instructions:
+
 -At the top of this repository you will see link called “tag." Click here to download the most recent stable release and download the source code zip file. Put an individual image file (.jpg) to be clustered into the same folder as the matlab files (these are labeled filename.m)
 -Open DL_demo.m in Matlab
 -Click the green “run” button
